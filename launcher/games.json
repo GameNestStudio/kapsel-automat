@@ -21,5 +21,17 @@
       "tags": ["Early Access", "Angeln", "Online"],
       "account": true
     }
+  ],
+  "software": [
+    {
+      "id": "nestclick",
+      "name": "NestClick",
+      "repo": "NoName1312a/nestclick",
+      "exe": "nestclick.exe",
+      "tagline": "Klicks und Tasten, die sich von allein drücken.",
+      "description": "Auto-Klicker, Makro-Rekorder, Bilderkennung, Skripte und Anti-AFK in einer App. Du nimmst einmal auf, was du ständig wiederholst, und NestClick macht es für dich.",
+      "tags": ["Quelloffen", "Deutsch und Englisch"],
+      "palette": ["#d81f2f", "#ff918b"]
+    }
   ]
 }
