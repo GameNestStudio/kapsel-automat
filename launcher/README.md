@@ -20,10 +20,10 @@ Kleiner Launcher im Stil von Steam (Godot 4.4). Er zeigt links alle Spiele aus e
 {
   "id": "mein-spiel",
   "name": "Mein Spiel",
-  "repo": "NoName1312a/mein-spiel",
+  "repo": "GameNestStudio/mein-spiel",
   "pack": "MeinSpiel.pck",
   "description": "Ein Satz, worum es geht.",
-  "cover_url": "https://raw.githubusercontent.com/NoName1312a/mein-spiel/main/cover.png"
+  "cover_url": "https://raw.githubusercontent.com/GameNestStudio/mein-spiel/main/cover.png"
 }
 ```
 

@@ -15,8 +15,8 @@ const MUTED := Color(1, 1, 1, 0.6)
 var version := ""
 var settings := {
 	"api_base": "https://api.github.com",
-	"catalog_url": "https://raw.githubusercontent.com/NoName1312a/kapsel-automat/main/launcher/games.json",
-	"launcher_repo": "NoName1312a/kapsel-automat",
+	"catalog_url": "https://raw.githubusercontent.com/GameNestStudio/kapsel-automat/main/launcher/games.json",
+	"launcher_repo": "GameNestStudio/kapsel-automat",
 	"minimize_on_play": true,
 }
 var base_dir := ""

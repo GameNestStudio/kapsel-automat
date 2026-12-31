@@ -3,7 +3,7 @@
     {
       "id": "kapsel-automat",
       "name": "Twisty Turvy",
-      "repo": "NoName1312a/kapsel-automat",
+      "repo": "GameNestStudio/kapsel-automat",
       "asset_prefix": "kapsel-automat-",
       "asset_suffix": "game.zip",
       "pack": "KapselAutomat.pck",
@@ -13,7 +13,7 @@
     {
       "id": "tight-lines",
       "name": "Tight Lines",
-      "repo": "NoName1312a/tight-lines-releases",
+      "repo": "GameNestStudio/tight-lines-releases",
       "asset_prefix": "tight-lines-",
       "asset_suffix": "game.zip",
       "pack": "tight-lines.pck",
@@ -26,13 +26,13 @@
     {
       "id": "nestclick",
       "name": "NestClick",
-      "repo": "NoName1312a/nestclick",
+      "repo": "GameNestStudio/nestclick",
       "exe": "nestclick.exe",
       "tagline": "Klicks und Tasten, die sich von allein drücken.",
       "description": "Auto-Klicker, Makro-Rekorder, Bilderkennung, Skripte und Anti-AFK in einer App. Du nimmst einmal auf, was du ständig wiederholst, und NestClick macht es für dich.",
       "tags": ["Quelloffen", "Deutsch und Englisch"],
       "palette": ["#d81f2f", "#ff918b"],
-      "icon": "https://raw.githubusercontent.com/NoName1312a/nestclick/main/src-tauri/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/GameNestStudio/nestclick/main/src-tauri/icons/icon.png"
     }
   ]
 }
